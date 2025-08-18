@@ -1,13 +1,13 @@
 Binary Lifting Principle :
-Any number can be expressed in forms of powers of 2 : 
-    NUM    BINARY
-Ex : 9 ->  1001   -> 2^3 + 2^0 -> 8 + 1 
-   : 10 ->  1010   -> 2^3 + 2^1 -> 8 + 2
-   : 13 ->  1101   -> 2^3 + 2^2 + 2^1 -> 8 + 4 + 1
+# Any number can be expressed in forms of powers of 2 : 
+        NUM    BINARY  
+    Ex : 9 ->  1001   -> 2^3 + 2^0 -> 8 + 1 
+       : 10 ->  1010   -> 2^3 + 2^1 -> 8 + 2
+       : 13 ->  1101   -> 2^3 + 2^2 + 2^1 -> 8 + 4 + 1
    
 ## KTH PARENT
 In Generic Tree , if the Kth Parent asked -> it the Parent of a node K level up !
-nstead of traversing the tree manually for k steps, we precompute ancestors at powers of 2 (like 1st, 2nd, 4th, 8th parent...) using Binary Lifting. 
+Instead of traversing the tree manually for k steps, we precompute ancestors at powers of 2 (like 1st, 2nd, 4th, 8th parent...) using Binary Lifting. 
 
 ### Key idea is:
 
