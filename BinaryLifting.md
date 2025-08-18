@@ -19,7 +19,7 @@ Finding 5th ancestor of node u
 5 = 101₂ (binary) → 2⁰ + 2²
 
 This means, move 1 step (2⁰) and then 4 steps (2²) : {Ask par of your parent !}
-```
+```cpp
 Code :#include<iostream>
 #include<vector>
 using namespace std;
